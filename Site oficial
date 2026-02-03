@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpha Financeiro | BPO Financeiro</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f5f6fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #0b1f33;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header img {
+      max-width: 140px;
+      margin-bottom: 10px;
+    }
+
+    header h1 {
+      color: #d4af37;
+      margin: 5px 0;
+    }
+
+    header p {
+      color: #ffffff;
+      font-size: 1.1em;
+    }
+
+    nav {
+      background-color: #081726;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #ffffff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      margin-bottom: 50px;
+    }
+
+    h2 {
+      color: #0b1f33;
+      border-bottom: 2px solid #d4af37;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background-color: #0b1f33;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="Alpha Financeiro">
+  <h1>Alpha Financeiro</h1>
+  <p>Gestão Financeira para pequenas e médias empresas</p>
+</header>
+
+<nav>
+  <a href="#sobre">Sobre</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<div class="container">
+
+  <section id="sobre">
+    <h2>Sobre a Alpha Financeiro</h2>
+    <p>
+      A Alpha Financeiro é especializada em BPO Financeiro, oferecendo soluções completas
+      para organização, controle e crescimento financeiro de pequenas e médias empresas.
+    </p>
+    <p>
+      Atuamos de forma estratégica para que nossos clientes tenham clareza nos números,
+      tomada de decisão segura e mais tempo para focar no crescimento do negócio.
+    </p>
+  </section>
+
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <ul>
+      <li>✔ BPO Financeiro completo</li>
+      <li>✔ Controle de contas a pagar e a receber</li>
+      <li>✔ Conciliação bancária</li>
+      <li>✔ Relatórios financeiros e indicadores</li>
+      <li>✔ Apoio à tomada de decisões</li>
+      <li>✔ Organização do fluxo de caixa</li>
+    </ul>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p><strong>Localização:</strong> Salvador / BA</p>
+    <p><strong>Telefone:</strong> (71) 99136-1364</p>
+    <p><strong>E-mail:</strong> alphafinanceiro@outlook.com</p>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 Alpha Financeiro • Todos os direitos reservados
+</footer>
+
+</body>
+</html>
